@@ -24,8 +24,8 @@ uv run my-server          # serves over stdio
 | `author_name` | free text | `LICENSE` |
 
 The generated project comes with its tests, a CI workflow (ruff, pytest, pip-audit),
-pre-commit hooks that run ruff from the project's own lock, Dependabot, an MIT licence and a
-README. Commit `uv.lock` after the first `uv sync`.
+pre-commit hooks that run ruff from the project's own lock and refuse commits to `main`,
+Dependabot, an MIT licence and a README. Commit `uv.lock` after the first `uv sync`.
 
 ## Drive it from a client
 
